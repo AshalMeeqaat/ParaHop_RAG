@@ -1,0 +1,7 @@
+Run,N,EM,F1,Avg Latency/Q (s),Retrieve (s),Generate (s),Decompose (s),Avg n_subqs,Wall Time (s)
+hotpotqa_baseline,200,0.36,0.4695,0.412,0.0537,0.3583,0.0,0.0,83.1
+hotpotqa_parahop_seq,200,0.36,0.4695,0.429,0.0501,0.3559,0.0228,1.0,86.4
+hotpotqa_parahop_pdc,200,0.36,0.4695,1.72,0.0787,1.6044,0.0367,1.0,86.7
+multihop_baseline,200,0.46,0.4916,0.479,0.2235,0.2559,0.0,0.0,96.6
+multihop_parahop_seq,200,0.46,0.4916,0.489,0.2069,0.2489,0.0333,1.0,98.6
+multihop_parahop_pdc,200,0.46,0.4916,2.062,0.2855,1.7229,0.0539,1.0,103.6
